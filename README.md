@@ -1,4 +1,5 @@
-# Hi, I'm Midhun M B
+
+![Midhun MB — AI Engineering and Data Science](./Midhun-Orbit.gif.svg)
 
 I'm a B.Tech Computer Science and Engineering graduate (2026) and a Data Science Intern at Luminar Technolab in Kochi, Kerala. I build predictive models with Python and scikit-learn and turn them into interactive Streamlit apps. My computer vision work includes a face recognition application built with OpenCV.
 
