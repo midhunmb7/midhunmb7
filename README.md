@@ -21,7 +21,7 @@ I built a Streamlit app that shows how a K-Nearest Neighbors model classifies a 
 
 **[Try the live HeartAtlas app](https://heartatlas-gnejhmkzwkcpgedpcab3yd.streamlit.app/)** · [Explore the code and notebook](https://github.com/midhunmb7/heartatlas)
 
-![HeartAtlas prediction form showing the sample inputs and the model’s classification](<./heartimg(1).webp>)
+![HeartAtlas prediction form showing the sample inputs and the model’s classification](<./heartimg.png>)
 
 *In this example, four of the five closest training records had the label “Disease recorded.”*
 
