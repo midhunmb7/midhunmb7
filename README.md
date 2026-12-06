@@ -15,6 +15,17 @@ Enter a home’s location, floor area, bedroom count, and bathroom count to get 
 
 I cleaned and filtered 13,320 property listings and compared five regression approaches. On 1,897 test listings, a Random Forest trained on log-transformed prices achieved the lowest mean absolute error of ₹18.67 lakh.
 
+### HeartAtlas | Heart Disease Classification
+
+I built a Streamlit app that shows how a K-Nearest Neighbors model classifies a sample record. Enter measurements such as age, cholesterol, and resting blood pressure to see which outcome is most common among the five closest training records. You can also explore the dataset and review the model’s performance on held-out records.
+
+**[Try the live HeartAtlas app](https://heartatlas-gnejhmkzwkcpgedpcab3yd.streamlit.app/)** · [Explore the code and notebook](https://github.com/midhunmb7/heartatlas)
+
+![HeartAtlas prediction form showing the sample inputs and the model’s classification](<./heartimg(1).webp>)
+
+*In this example, four of the five closest training records had the label “Disease recorded.”*
+
+
 ## Technical skills
 
 - **Programming and databases:** Python, SQL, MySQL
